@@ -1,11 +1,11 @@
-<!--
+<pre align="center">
   ███╗   ██╗ ██████╗ ██╗   ██╗ █████╗ ██╗      ██████╗ ██████╗ ██╗  ██╗
   ████╗  ██║██╔═══██╗██║   ██║██╔══██╗██║     ██╔═══██╗██╔══██╗╚██╗██╔╝
   ██╔██╗ ██║██║   ██║██║   ██║███████║██║     ██║   ██║██████╔╝ ╚███╔╝
   ██║╚██╗██║██║   ██║╚██╗ ██╔╝██╔══██║██║     ██║   ██║██╔══██╗ ██╔██╗
   ██║ ╚████║╚██████╔╝ ╚████╔╝ ██║  ██║███████╗╚██████╔╝██║  ██║██╔╝ ██╗
   ╚═╝  ╚═══╝ ╚═════╝   ╚═══╝  ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
--->
+</pre>
 
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=4000&color=8E2DE2&center=true&vCenter=true&width=900&lines=Novalorx+Labs;Engineering+Decentralized+Intelligence;Web3+Infrastructure+%7C+AI+Systems+%7C+Cloud+Architecture" />
